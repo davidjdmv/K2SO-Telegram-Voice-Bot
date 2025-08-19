@@ -1,0 +1,10 @@
+python-telegram-bot==21.4
+langchain-community==0.2.10
+openai==1.40.6
+transformers==4.42.4
+torch>=2.2.0; platform_system!="Darwin" or platform_machine!="arm64"
+pydub==0.25.1
+gTTS==2.5.3
+scipy==1.13.1
+numpy==1.26.4
+python-dotenv==1.0.1

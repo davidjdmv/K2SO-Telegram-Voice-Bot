@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+
+# Entorno
+.env
+
+# Audio temporales
+*.ogg
+*.wav
+*.mp3
+processed_full.wav
+temp_full.wav
+temp_input.mp3
+
+# IDEs
+.vscode/
+.idea/
